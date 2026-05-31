@@ -112,7 +112,7 @@ SistemaBanco → usa BancoService
 
 
 
-## ⚙️ Funcionalidades do Sistema
+## Funcionalidades do Sistema
 
 * Cadastro de Conta Corrente
 * Cadastro de Conta Poupança
